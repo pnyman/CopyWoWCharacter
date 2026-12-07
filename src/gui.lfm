@@ -73,7 +73,7 @@ object Form1: TForm1
       Width = 250
       Align = alTop
       Alignment = taCenter
-      Caption = 'From:'
+      Caption = 'From'
       Font.Height = -20
       ParentFont = False
     end
@@ -139,7 +139,7 @@ object Form1: TForm1
       Width = 250
       Alignment = taCenter
       Anchors = [akTop, akLeft, akRight]
-      Caption = 'To:'
+      Caption = 'To'
       Font.Height = -20
       ParentFont = False
     end
