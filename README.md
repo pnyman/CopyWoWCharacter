@@ -8,7 +8,7 @@ Tested to work on Turtle WoW.
 * Set your WoW-directory in the Settings menu.
 * Select characters to copy from and to.
 * A zip-file with the old settings will be created as backup
-  in the receiving character's directory.
+  in the receiving character’s directory.
 
 ## Compilation
 * Download the project from Github.
